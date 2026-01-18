@@ -12,6 +12,7 @@ Esta es una aplicación web para mostrar una galería de memes de programación,
 |--------|-------------|
 | [[📖 Guía de inicio rápido]] | Empieza aquí si eres nuevo/a en el proyecto |
 | [[🛠️ Instrucciones de instalación]] | Cómo configurar el proyecto en tu ordenador |
+| [[☁️ GitHub Codespaces]] | Programa desde el navegador sin instalar nada (¡60h gratis/mes!) |
 | [[📚 Glosario de términos]] | Diccionario de términos técnicos explicados |
 
 ---
