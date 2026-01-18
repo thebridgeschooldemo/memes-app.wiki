@@ -58,7 +58,7 @@ pip install -r requirements.txt
 
 ### 3️⃣ Ejecuta el servidor
 ```bash
-uvicorn app:app --reload
+fastapi dev app.py
 ```
 
 ### 4️⃣ Abre en el navegador

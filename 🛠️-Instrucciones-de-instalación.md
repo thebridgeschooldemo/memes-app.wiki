@@ -100,21 +100,33 @@ pip list
 ### Paso 4: Ejecutar el servidor
 
 ```bash
-uvicorn app:app --reload
+fastapi dev app.py
 ```
 
 **¿Qué significa cada parte?**
-- `uvicorn` - El servidor que ejecuta nuestra app
-- `app:app` - "En el archivo `app.py`, busca la variable `app`"
-- `--reload` - Reinicia automáticamente cuando guardas cambios (útil para desarrollo)
+- `fastapi` - El CLI (interfaz de línea de comandos) de FastAPI
+- `dev` - Modo desarrollo (con recarga automática cuando guardas cambios)
+- `app.py` - El archivo principal de nuestra aplicación
 
 **¿Qué deberías ver?**
 ```
-INFO:     Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
-INFO:     Started reloader process [12345]
-INFO:     Started server process [12346]
-INFO:     Waiting for application startup.
-INFO:     Application startup complete.
+   FastAPI   Starting development server 🚀
+
+   Searching for package file structure from directories with __init__.py files
+   Importing from /ruta/a/tu/proyecto
+
+   module   app
+   code     Importing the FastAPI app object from the module
+
+   app      Using import string: app:app
+   server   Server started at http://127.0.0.1:8000
+   server   Documentation at http://127.0.0.1:8000/docs
+
+   Logs:
+   INFO     Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
+   INFO     Started reloader process
+   INFO     Started server process
+   INFO     Application startup complete.
 ```
 
 ---

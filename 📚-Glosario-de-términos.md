@@ -310,8 +310,12 @@ git push origin mi-rama
 
 ### Uvicorn
 **Pronunciación:** "iu-vi-corn"  
-**¿Qué es?** Un servidor ASGI para ejecutar aplicaciones FastAPI.  
-**Comando:**
+**¿Qué es?** Un servidor ASGI para ejecutar aplicaciones FastAPI. Se ejecuta automáticamente cuando usas el CLI de FastAPI.  
+**Comando recomendado:**
+```bash
+fastapi dev app.py
+```
+**Comando alternativo (directo con uvicorn):**
 ```bash
 uvicorn app:app --reload
 ```
